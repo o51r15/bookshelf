@@ -97,6 +97,10 @@ Providers are configured at **Settings > Metadata Sources** in the UI. They're t
 
 If you have a problem, please [file an issue](https://github.com/o51r15/bookshelf/issues) or [start a discussion](https://github.com/o51r15/bookshelf/discussions).
 
+## Related projects
+
+More tools for Plex, Sonarr, Radarr and home servers are on [projects.sickbot.org](https://projects.sickbot.org/).
+
 ## License
 
 Derivative work of [Readarr](https://github.com/Readarr/Readarr) and [Prowlarr](https://github.com/Prowlarr/Prowlarr), both licensed [GPLv3](http://www.gnu.org/licenses/gpl.html). This project is therefore also licensed under GPLv3.
